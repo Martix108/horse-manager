@@ -1,0 +1,16 @@
+# Stable
+id,nazwa,maxCapacity
+74,Koniary,2
+
+# Horses
+id,name,breed,type,status,age,price,weight,condition
+75,Teścik,Kosmonaucik,ZIMNOKRWISTY,W_STADNINIE,2,3.0,4.0,ZDROWY
+
+# Ratings
+horseId,score,description,date
+75,5,fajny no,2025-12-08
+75,1,nie polecam,2025-12-08
+75,3,ok,2025-12-08
+75,5,ok,2025-12-08
+75,1,-1,2025-12-08
+75,5,2,2025-12-08

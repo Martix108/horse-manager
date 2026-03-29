@@ -1,0 +1,14 @@
+# Stable
+id,nazwa,maxCapacity
+4,Rogate Ranczo,5
+
+# Horses
+id,name,breed,type,status,age,price,weight,condition
+6,Gruba,Berta,ZIMNOKRWISTY,W_STADNINIE,73,12.0,42.0,ZDROWY
+89,Błyskawica,Arab,GORĄCOKRWISTY,W_STADNINIE,5,12000.0,450.0,ZDROWY
+
+# Ratings
+horseId,score,description,date
+6,5,Świetny koń!,2025-12-13
+6,5,Świetny koń!,2025-12-14
+6,5,Świetny koń!,2025-12-14
